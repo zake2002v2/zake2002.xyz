@@ -1,5 +1,5 @@
 $(document).ready(() => {
-    const mcnetworkurl = "mcnetwork.zake2002.xyz:19132";
+    const mcnetworkurl = "mcnetwork.zake2002.xyz:25577";
     const mcservers = [
         "mcnetwork.zake2002.xyz:22002", //Zake2002-Server
         "mcnetwork.zake2002.xyz:29656", //Creative
