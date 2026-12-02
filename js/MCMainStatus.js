@@ -1,8 +1,8 @@
 $(document).ready(() => {
     const mcnetworkurl = "mcnetwork.zake2002.xyz:25577";
-    const mcmainserver = "mcnetwork.zake2002.xyz:22002";
-    const mccreativeserver = "mcnetwork.zake2002.xyz:29656";
-    const mclegacyserver = "mcnetwork.zake2002.xyz:29653";
+    const mcmainserver = "zake2002.blockworlds.io:22002";
+    const mccreativeserver = "zake2002.blockworlds.io:29656";
+    const mclegacyserver = "zake2002.blockworlds.io:29653";
     const mcoriginalserver = "zxcorporiginalserver.falixsrv.me:22106";
 
     // Fetch network status for MCMap

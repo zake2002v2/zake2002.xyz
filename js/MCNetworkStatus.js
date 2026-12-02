@@ -1,13 +1,13 @@
 $(document).ready(() => {
     const mcnetworkurl = "mcnetwork.zake2002.xyz:25577";
     const mcservers = [
-        "mcnetwork.zake2002.xyz:22002", //Zake2002-Server
-        "mcnetwork.zake2002.xyz:29656", //Creative
-        "mcnetwork.zake2002.xyz:29653", //Zake2002-Legacy
+        "zake2002.blockworlds.io:22002", //Zake2002-Server
+        "zake2002.blockworlds.io:29656", //Creative
+        "zake2002.blockworlds.io:29653", //Zake2002-Legacy
         "zxcorporiginalserver.falixsrv.me:22106", //Zake2002-Original
         "pc.zake2002.xyz:22002", //Zake2002-Computer
         "a5.kyttuslab.org:25565", //Kyttus-Lab
-        "mcnetwork.zake2002.xyz:32568", //SiegeCraft
+        "zake2002.blockworlds.io:32568", //SiegeCraft
         "post-banners.gl.at.ply.gg:59559", //SnailCraft
         "PhoenixHeartalicorn.zake2002.xyz:41996" //PhoenixHeart-Server
     ];
